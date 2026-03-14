@@ -1,0 +1,24 @@
+name: processwire-starter
+recipe: lamp
+config:
+  webroot: .
+  database: mariadb:10.6
+  php: '8.1'
+services:
+  appserver:
+    run_as_root:
+      - mkdir -p /var/lib/apt/lists/partial
+      - chmod -R 777 /var/lib/apt/lists
+      - apt-get update -y
+      - apt-get install -y unzip wget
+      - if [ ! -f /usr/bin/node ]; then curl -fsSL https://deb.nodesource.com/setup_20.x | bash - && apt-get install -y nodejs; fi
+    ports:
+      - "5173:5173"
+tooling:
+  npm:
+    service: appserver
+  node:
+    service: appserver
+  vite:
+    service: appserver
+    cmd: npm run dev

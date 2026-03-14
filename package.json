@@ -1,0 +1,15 @@
+{
+  "name": "processwire-starter",
+  "version": "1.0.0",
+  "description": "haus303 ProcessWire starter with Vite",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "sass": "^1.69.0"
+  }
+}

@@ -1,0 +1,21 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Vite
+site/templates/dist/
+.vite/
+
+# ProcessWire
+site/assets/cache/
+site/assets/logs/
+site/assets/sessions/
+site/config.php
+
+# Lando
+.lando/
+
+# OS
+.DS_Store
+Thumbs.db
